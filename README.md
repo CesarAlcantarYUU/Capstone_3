@@ -19,4 +19,5 @@ Created a Power BI report analyzing store and online sales from 2022 - 2025 for 
 - Sales are strongest in Q4, with December the highest month across the four years combined.
 
 ## Video
-(link coming soon)
+https://drive.google.com/file/d/1wgLakdZ0hrd4weg5qDK0QjjE-hGln3a9/view?usp=drive_link
+
